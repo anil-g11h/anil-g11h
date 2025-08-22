@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   my-badges:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     steps:
       - name: Update My Badges
         run: npx update-my-badges ${{github.repository_owner}}
