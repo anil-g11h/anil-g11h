@@ -1,0 +1,51 @@
+[
+  {
+    "id": "a-commit",
+    "tier": 1,
+    "desc": "One of my commit sha starts with \"a\".",
+    "body": "- <a href=\"https://github.com/anil-g11h/Thrive/commit/a94817f3f5c3c5ddb50bfb953fc1d73d0d887fa1\"><strong>a</strong>94817f3f5c3c5ddb50bfb953fc1d73d0d887fa1</a>",
+    "image": "https://my-badges.github.io/my-badges/a-commit.png"
+  },
+  {
+    "id": "favorite-word",
+    "tier": 0,
+    "desc": "My favorite word is \"update\".",
+    "body": "My favorite commit message words are:\n\n1. update (used 27 times)\n2. fix (used 16 times)\n3. readme.md (used 13 times)\n4. create (used 8 times)\n5. add (used 6 times)",
+    "image": "https://my-badges.github.io/my-badges/favorite-word.png"
+  },
+  {
+    "id": "fix-2",
+    "tier": 1,
+    "desc": "I did 2 sequential fixes.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/gDotCo/chat/commit/fcb4413f2363310e0df98917004cf5c7668175eb\">fcb4413</a>: fix env\n- <a href=\"https://github.com/gDotCo/chat/commit/c0cd91bd8af65038fff5acc1e43379caf95a1a08\">c0cd91b</a>: fix endpoint",
+    "image": "https://my-badges.github.io/my-badges/fix-2.png"
+  },
+  {
+    "id": "fix-5",
+    "tier": 4,
+    "desc": "I did 5 sequential fixes.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/gDotCo/chat/commit/48c838e933daf801bd340b9e269d9d15ddda7559\">48c838e</a>: fix variable reading\n- <a href=\"https://github.com/gDotCo/chat/commit/66df3758c21a7a1eded8ff0a692cea98623ae95e\">66df375</a>: fix key\n- <a href=\"https://github.com/gDotCo/chat/commit/f579c65d04d93e46ec0f41bd9e696ce90ddb6c1a\">f579c65</a>: fix key\n- <a href=\"https://github.com/gDotCo/chat/commit/0eb553c69e5aa33005ba189e29fbec1919a33f3b\">0eb553c</a>: fix env var\n- <a href=\"https://github.com/gDotCo/chat/commit/d05da9ec53b71ca7ace1ea9dd4c6b7be60b445fb\">d05da9e</a>: fix ABLY_KEY",
+    "image": "https://my-badges.github.io/my-badges/fix-5.png"
+  },
+  {
+    "id": "public-keys-3",
+    "tier": 3,
+    "desc": "I have three public keys",
+    "body": "",
+    "image": "https://my-badges.github.io/my-badges/public-keys-3.png"
+  },
+  {
+    "id": "morning-commits",
+    "tier": 0,
+    "desc": "I commit in the morning.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/gDotCo/chat/commit/8bd25b06587f8925bb55084043378389ca67d804\">8bd25b0</a>\n- <a href=\"https://github.com/gDotCo/chat/commit/57f01128a3dad40b002af263fc6fda166359616b\">57f0112</a>",
+    "image": "https://my-badges.github.io/my-badges/morning-commits.png"
+  },
+  {
+    "id": "evening-commits",
+    "tier": 0,
+    "desc": "I commit in the evening.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/gDotCo/chat/commit/f9fe1a6bb9ffdcecfeb859357cd269ebcf45e795\">f9fe1a6</a>\n- <a href=\"https://github.com/gDotCo/chat/commit/3156f11339609c7c77932f87d97df3babf41cc54\">3156f11</a>\n- <a href=\"https://github.com/anil-g11h/echo_mate_lite/commit/c0afcc8eab084408a39a1590478b3a97d2d502f7\">c0afcc8</a>\n- <a href=\"https://github.com/anil-g11h/echo_mate_lite/commit/a1cf01976cdf7ca2286bebd9fd375b0435743ef0\">a1cf019</a>\n- <a href=\"https://github.com/anil-g11h/echo_mate_lite/commit/7b0179150606f716d163c5f4912fe8f68cf447f3\">7b01791</a>\n- <a href=\"https://github.com/anil-g11h/echo_mate_lite/commit/3bab2af723cf1560cc936f8537b7b77fddf8142e\">3bab2af</a>",
+    "image": "https://my-badges.github.io/my-badges/evening-commits.png"
+  }
+]
